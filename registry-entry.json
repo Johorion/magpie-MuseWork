@@ -1,0 +1,11 @@
+{
+  "package": "@johorionmagpie-musework",
+  "name": "magpie-MuseWork",
+  "providers": [
+    "musework"
+  ],
+  "summary": {
+    "en": "MuseWork, Muse AI's AI work companion, becomes a magpie provider through this plugin.",
+    "zh": "MuseWork 由 Muse AI 出品，本插件把它的账号与模型带进 magpie。"
+  }
+}
